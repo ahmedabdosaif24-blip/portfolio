@@ -1,296 +1,448 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ahmed Abdulhamed Mohamed | Clinical Pharmacy Portfolio</title>
-
-    <!-- Google Fonts: Poppins & Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmed Abdulhamed | Clinical Pharmacist &amp; Pharmacy Student</title>
+  <meta name="description" content="Portfolio of Ahmed Abdulhamed — Clinical Pharmacist and Pharmacy Student at Minia National University. Community pharmacy experience, pharmaceutical internships, and continuous professional development.">
+  <meta property="og:title" content="Ahmed Abdulhamed | Clinical Pharmacist">
+  <meta property="og:description" content="Combining pharmaceutical knowledge, practical experience, and a passion for continuous professional development.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="picture/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
 </head>
+<body>
 
-<body class="light-mode">
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="brand">
+        <img src="picture/as-logo.jpg" alt="AS logo" class="brand-logo">
+        <span class="brand-name">AHMED ABDULHAMED <i class="dot"></i></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#training" class="nav-link">Training</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-cta">Let's Talk <span aria-hidden="true">&#8599;</span></a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7" stroke-width="2" stroke-linecap="round" fill="none" stroke="currentColor"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="logo">
-            <span class="medical-cross">+</span> Ahmed <span style="color: var(--primary);">Abdulhamed</span>
+  <main>
+    <!-- ============ 01 HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Ahmed Abdulhamed<br><span>Clinical Pharmacist | Pharmacy Student</span></p>
+          <h1 class="hero-title reveal">PHARMA<br>WITH<br><span class="red">PURPOSE</span><span class="dot-xl">.</span></h1>
+          <p class="hero-intro reveal">Combining pharmaceutical knowledge, practical experience, and a passion for continuous professional development.</p>
+          <div class="hero-actions reveal">
+            <a href="#about" class="btn btn-dark">Explore My Journey <span aria-hidden="true">&#8599;</span></a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+          <div class="hero-socials reveal" aria-label="Social links">
+            <a href="https://www.linkedin.com/in/ahmed-abdulhamed-885a562b2/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4v15h-4V8zm7.5 0h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-7.9c0-1.88-.03-4.3-2.62-4.3-2.62 0-3.02 2.05-3.02 4.17V23H8V8z"/></svg>
+            </a>
+            <a href="https://www.facebook.com/share/18ujuHs5Ay/" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.3-.04-1.3-.13-2.45-.13-2.4 0-4.05 1.47-4.05 4.17v2.33H7.5V13h2.7v8h3.3z"/></svg>
+            </a>
+            <a href="https://wa.me/201093630379" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24"><path d="M12 2a9.9 9.9 0 0 0-8.5 15.1L2 22l5-1.4A10 10 0 1 0 12 2zm5.4 14.1c-.23.65-1.35 1.24-1.87 1.29-.5.05-1.13.24-3.8-.8-3.2-1.26-5.24-4.53-5.4-4.74-.16-.21-1.3-1.73-1.3-3.3 0-1.57.82-2.34 1.11-2.66.29-.32.63-.4.84-.4h.6c.2 0 .46-.07.72.55.26.63.9 2.18.98 2.34.08.16.13.35.02.56-.1.21-.16.34-.32.53-.16.19-.34.42-.48.56-.16.16-.33.34-.14.66.19.32.84 1.39 1.8 2.25 1.24 1.1 2.28 1.45 2.6 1.61.32.16.51.14.7-.08.19-.21.8-.94 1.02-1.26.21-.32.42-.26.7-.16.29.11 1.84.87 2.16 1.03.32.16.53.24.61.37.08.14.08.79-.15 1.44z"/></svg>
+            </a>
+            <a href="mailto:ahmedabdosaif24@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm10 8.6L3.6 6.2v12h16.8v-12L12 12.6zM4.5 5.5h15L12 10.9 4.5 5.5z"/></svg>
+            </a>
+          </div>
         </div>
-        <div class="nav-right">
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#activities">Activities</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#objective">Objective</a></li>
-                <li><a href="#contact" class="nav-contact">Contact</a></li>
+        <div class="hero-visual reveal">
+          <div class="red-block" aria-hidden="true"></div>
+          <figure class="hero-photo">
+            <img src="picture/portrait-cutout.png" alt="Ahmed Abdulhamed" width="1308" height="1203" fetchpriority="high">
+          </figure>
+          <div class="brush" aria-hidden="true">
+            <svg viewBox="0 0 220 60" preserveAspectRatio="none"><path d="M5 40 C 50 15, 90 50, 130 25 S 200 35, 215 20" stroke="#E93625" stroke-width="10" fill="none" stroke-linecap="round"/></svg>
+          </div>
+          <p class="signature" aria-label="Signature: Ahmed Abdulhamed">Ahmed Abdulhamed</p>
+          <span class="hero-badge">AVAILABLE FOR<br>OPPORTUNITIES</span>
+        </div>
+      </div>
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>CLINICAL PHARMACY&nbsp;&mdash;&nbsp;COMMUNITY PHARMACY&nbsp;&mdash;&nbsp;PATIENT CARE&nbsp;&mdash;&nbsp;PHARMACEUTICAL INDUSTRY&nbsp;&mdash;&nbsp;</span>
+          <span>CLINICAL PHARMACY&nbsp;&mdash;&nbsp;COMMUNITY PHARMACY&nbsp;&mdash;&nbsp;PATIENT CARE&nbsp;&mdash;&nbsp;PHARMACEUTICAL INDUSTRY&nbsp;&mdash;&nbsp;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="label reveal"><i class="dot"></i> ABOUT ME</p>
+        <div class="about-grid">
+          <h2 class="h2 reveal">A PHARMACIST IN THE MAKING, GROUNDED IN PRACTICE.</h2>
+          <div class="about-body reveal">
+            <p>I am a Pharmacy student at Minia National University with practical experience in community pharmacy and exposure to pharmaceutical industry training programs.</p>
+            <p>My journey combines academic pharmaceutical knowledge, patient communication, product knowledge, teamwork, and professional development.</p>
+            <p>I am continuously working to expand my clinical and pharmaceutical knowledge while developing my communication, leadership, and problem-solving skills.</p>
+          </div>
+        </div>
+        <div class="facts reveal">
+          <div class="fact"><span>University</span><strong>Minia National University</strong></div>
+          <div class="fact"><span>Faculty</span><strong>Faculty of Pharmacy</strong></div>
+          <div class="fact"><span>Field</span><strong>Pharmacy</strong></div>
+          <div class="fact"><span>Interests</span><strong>Clinical Pharmacy &middot; Community Pharmacy &middot; Pharmaceutical Industry &middot; Medical Marketing</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 EXPERIENCE ============ -->
+    <section class="section section-gray" id="experience">
+      <div class="container">
+        <p class="label reveal"><i class="dot"></i> PROFESSIONAL EXPERIENCE</p>
+        <h2 class="h2 reveal">WHERE I'VE<br>WORKED.</h2>
+        <div class="timeline">
+          <article class="xp reveal current">
+            <div class="xp-period"><span class="xp-date">Aug 2025 &ndash; Present</span><span class="xp-tag">Current</span></div>
+            <div class="xp-card">
+              <h3>Community Pharmacist</h3>
+              <p class="xp-place">Dr. Mohamed Ramadan Pharmacy</p>
+              <ul>
+                <li>Dispensing medications and handling prescriptions.</li>
+                <li>Patient communication and counseling.</li>
+                <li>Supporting patients with appropriate medication-use instructions.</li>
+                <li>OTC product recommendations within professional scope.</li>
+                <li>Understanding medication availability and pharmacy inventory.</li>
+                <li>Developing communication and customer service skills.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="xp reveal">
+            <div class="xp-period"><span class="xp-date">2025</span></div>
+            <div class="xp-card">
+              <h3>Pharmacy Work Experience</h3>
+              <p class="xp-place">Dr. Mohsen Abdel Moneim Pharmacy &ndash; Al-Arqam Pharmacy</p>
+              <ul>
+                <li>Community pharmacy operations.</li>
+                <li>Medication dispensing.</li>
+                <li>Customer interaction.</li>
+                <li>Product knowledge.</li>
+                <li>Pharmacy workflow and daily operations.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="xp reveal">
+            <div class="xp-period"><span class="xp-date">Jul 2024 &ndash; 2025</span></div>
+            <div class="xp-card">
+              <h3>Pharmacy Trainee</h3>
+              <p class="xp-place">Dr. Haitham Mahmoud Soliman Pharmacy</p>
+              <ul>
+                <li>Patient interaction and understanding patient needs.</li>
+                <li>Prescription handling and medication dispensing.</li>
+                <li>Developing practical pharmacy skills.</li>
+                <li>Improving product knowledge.</li>
+                <li>Learning community pharmacy workflow.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="xp reveal">
+            <div class="xp-period"><span class="xp-date">July 2023 &ndash; 2024</span></div>
+            <div class="xp-card">
+              <h3>Pharmacy Trainee</h3>
+              <p class="xp-place">Dr. Beshoy Makram Pharmacy</p>
+              <ul>
+                <li>Orientation to the daily community pharmacy routine.</li>
+                <li>Medication storage conditions and stock organization.</li>
+                <li>OTC product categories and common customer questions.</li>
+                <li>Observing pharmacist&ndash;patient counseling.</li>
+                <li>Pharmacy paperwork and record keeping.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="xp reveal">
+            <div class="xp-period"><span class="xp-date">July 2023 &ndash; 2024</span></div>
+            <div class="xp-card">
+              <h3>Pharmacy Trainee</h3>
+              <p class="xp-place">Dr. Ghada Hamdy Pharmacy</p>
+              <ul>
+                <li>Introduction to community pharmacy practice.</li>
+                <li>Medication names and dosage forms.</li>
+                <li>Prescription handling.</li>
+                <li>Patient communication.</li>
+                <li>Basic pharmacy operations.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 INTERNSHIPS & TRAINING ============ -->
+    <section class="section" id="training">
+      <div class="container">
+        <p class="label reveal"><i class="dot"></i> INTERNSHIPS &amp; TRAINING</p>
+        <h2 class="h2 reveal">INDUSTRY<br>EXPOSURE.</h2>
+        <div class="training-grid">
+          <article class="train-card reveal">
+            <div class="train-top">
+              <h3>SATO Pharma</h3>
+              <span class="train-meta">Internship &middot; One Month</span>
+            </div>
+            <div class="achiever">
+              <span class="achiever-star" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 1.5l2.6 6.6 7.1.5-5.4 4.6 1.7 6.9L12 16.9 6 20.1l1.7-6.9L2.3 8.6l7.1-.5L12 1.5z"/></svg>
+              </span>
+              <div><strong>BEST ACHIEVER</strong><span>First Place / Top Performer</span></div>
+            </div>
+            <ul class="train-list">
+              <li>Lacto 1 Advanced &amp; Lacto 2 Advanced.</li>
+              <li>Infant nutrition product knowledge.</li>
+              <li>Understanding product formulations and key ingredients.</li>
+              <li>Product differentiation.</li>
+              <li>Pharmaceutical product presentation.</li>
+              <li>Communication and product promotion skills.</li>
             </ul>
-            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
-                🌙
-            </button>
-            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Navigation">
-                ☰
-            </button>
-        </div>
-    </nav>
-
-    <!-- 1. Hero Section -->
-    <section id="hero" class="hero">
-        
-        <!-- Animated Flying Medical Elements -->
-        <div class="flying-element stethoscope-element">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.5.5 0 0 0-.5.5v11a4 4 0 1 1-8 0V4a.5.5 0 0 0-.5-.5z"/>
-                <path d="M8 15v4a4 4 0 1 0 8 0v-5"/>
-                <circle cx="16" cy="14" r="2"/>
-            </svg>
-        </div>
-        <div class="flying-element flask-element">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M10 2v7.31"/>
-                <path d="M14 9.3V1.99"/>
-                <path d="m8.5 2 7 0"/>
-                <path d="M14 9.3a14.7 14.7 0 0 1 5.8 8.9V20c0 1.1-.9 2-2 2H6.2a2 2 0 0 1-2-2v-1.8a14.7 14.7 0 0 1 5.8-8.9Z"/>
-                <path d="M6 14h12"/>
-            </svg>
-        </div>
-
-        <div class="container hero-container">
-            <div class="hero-content reveal">
-                <div class="badge">Professional Portfolio</div>
-                <h1 class="name">Ahmed Abdulhamed Mohamed</h1>
-                <h2 class="title">Clinical Pharmacy Student</h2>
-                <p class="intro">
-                    A passionate Clinical Pharmacy student from Egypt, dedicated to advancing healthcare through
-                    pharmaceutical knowledge, patient-centered care, and professional excellence.
-                </p>
-                <div class="hero-cta">
-                    <a href="#experience" class="btn btn-primary">View My Experience</a>
-                    <a href="#contact" class="btn btn-outline">Contact Me</a>
-                </div>
+          </article>
+          <article class="train-card reveal">
+            <div class="train-top">
+              <h3>Hefny Pharma Group <small>(HPG)</small></h3>
+              <span class="train-meta">Careerify Internship &middot; Summer Training &middot; Sep 2025 &middot; Online</span>
             </div>
-            <div class="hero-image reveal">
-                <img src="picture/profile.jpg" alt="Ahmed Abdulhamed Mohamed" class="profile-placeholder">
+            <div class="achiever">
+              <span class="achiever-star" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 1.5l2.6 6.6 7.1.5-5.4 4.6 1.7 6.9L12 16.9 6 20.1l1.7-6.9L2.3 8.6l7.1-.5L12 1.5z"/></svg>
+              </span>
+              <div><strong>BEST ACHIEVER</strong><span>Careerify Summer Training</span></div>
             </div>
+            <ul class="train-list">
+              <li>Professional development.</li>
+              <li>Pharmaceutical industry exposure.</li>
+              <li>Communication skills.</li>
+              <li>Career development.</li>
+            </ul>
+          </article>
         </div>
+      </div>
     </section>
 
-    <!-- 2. About Me Section -->
-    <section id="about" class="section bg-light-blue">
-        <div class="container reveal">
-            <h2 class="section-title">About Me</h2>
-            <div class="card about-card">
-                <p>I am a Clinical Pharmacy student from Egypt at the Faculty of Pharmacy, Minia National University,
-                    passionate about healthcare, pharmaceutical sciences, and patient-centered care. I completed my
-                    school education at Al-Alsun International School, where I developed strong academic and
-                    communication skills. I am eager to build a successful career in the pharmaceutical field through
-                    continuous learning and practical experience.</p>
-            </div>
+    <!-- ============ 05 EDUCATION & CERTIFICATIONS ============ -->
+    <section class="section section-dark" id="education">
+      <div class="container">
+        <p class="label light reveal"><i class="dot"></i> EDUCATION &amp; CERTIFICATIONS</p>
+        <h2 class="h2 light reveal">LEARNING<br>NEVER STOPS.</h2>
+        <div class="cert-grid">
+          <article class="cert reveal featured">
+            <span class="cert-kind">Academic Education</span>
+            <h3>Minia National University</h3>
+            <p>Faculty of Pharmacy &mdash; Pharmacy Student.</p>
+          </article>
+          <article class="cert reveal">
+            <span class="cert-kind">Cambridge English</span>
+            <h3>Preliminary English Test (PET)</h3>
+            <p>CEFR Level B1 &middot; Overall Score 140 &middot; Pass at Grade C &middot; October 2026.</p>
+          </article>
+          <article class="cert reveal">
+            <span class="cert-kind">Egypt Scholars</span>
+            <h3>ES Lab in Scientific Research &mdash; Basics Level</h3>
+            <p>12-week online class &middot; Egypt Scholars Lab Program.</p>
+          </article>
+          <article class="cert reveal">
+            <span class="cert-kind">Careerify &ndash; HPG</span>
+            <h3>Certificate of Completion</h3>
+            <p>September 2025.</p>
+          </article>
+          <article class="cert reveal">
+            <span class="cert-kind">PharmaZ Career Summit 2026</span>
+            <h3>Certificate of Appreciation</h3>
+            <p>British University in Egypt &middot; Powered by MedZ &middot; 8&ndash;9 April 2026.</p>
+          </article>
         </div>
+      </div>
     </section>
 
-    <!-- 3. Education Section -->
-    <section id="education" class="section">
-        <div class="container reveal">
-            <h2 class="section-title">Education</h2>
-            <div class="education-card card">
-                <div class="icon-circle">🎓</div>
-                <div class="edu-details">
-                    <h3>Bachelor’s Degree in Clinical Pharmacy (In Progress)</h3>
-                    <h4>Faculty of Pharmacy, Minia National University</h4>
-                </div>
-            </div>
+    <!-- ============ 06 ACHIEVEMENTS ============ -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <p class="label reveal"><i class="dot"></i> ACHIEVEMENTS &amp; RECOGNITION</p>
+        <div class="ach-grid">
+          <h2 class="h2 reveal">RECOGNIZED<br>FOR <span class="red">RESULTS</span>.</h2>
+          <ul class="ach-list reveal">
+            <li><strong>Best Achiever</strong><span>SATO Pharma Internship</span></li>
+            <li><strong>First Place / Top Performer</strong><span>SATO Pharma Internship</span></li>
+            <li><strong>Best Achiever</strong><span>HPG Careerify Internship</span></li>
+            <li><strong>Program Completion</strong><span>Egypt Scholars Scientific Research &mdash; Basics</span></li>
+            <li><strong>Participation</strong><span>PharmaZ Career Summit 2026</span></li>
+          </ul>
         </div>
+      </div>
     </section>
 
-    <!-- 4. Experience & Training Section -->
-    <section id="experience" class="section bg-light-blue">
-        <div class="container reveal">
-            <h2 class="section-title">Professional Experience & Training</h2>
-            <div class="grid-layout">
-                <div class="card experience-card">
-                    <div class="med-icon">💊</div>
-                    <h3>Pharmacy Training Experience</h3>
-                    <p>I completed training in three pharmacies and worked in one pharmacy for five months, where I
-                        gained hands-on experience in dispensing medications, understanding prescriptions, patient
-                        counseling, and daily pharmacy operations. This practical exposure strengthened my
-                        pharmaceutical knowledge and improved my confidence in dealing with patients professionally.</p>
-                </div>
-
-                <div class="card experience-card">
-                    <div class="med-icon">💼</div>
-                    <h3>Medical Representative Internship</h3>
-                    <h4>HPG (Hefny Pharma Group)</h4>
-                    <p>Internship at Hefny Pharma Group gave me valuable exposure to pharmaceutical marketing and
-                        promotion strategies. I learned how medical representatives present products effectively to
-                        healthcare professionals and build professional relationships with doctors and pharmacists.</p>
-                </div>
-
-                <div class="card experience-card">
-                    <div class="med-icon">🏭</div>
-                    <h3>Internship</h3>
-                    <h4>SATO Pharma</h4>
-                    <p>My training at SATO Pharma enhanced my understanding of pharmaceutical manufacturing processes
-                        and company operations. It gave me deeper insight into drug production standards and industrial
-                        pharmacy practices.</p>
-                </div>
-
-                <div class="card experience-card">
-                    <div class="med-icon">📋</div>
-                    <h3>TPT Pharmacy Training Program</h3>
-                    <p>The TPT training program covered multiple pharmaceutical fields including Medical Representation,
-                        Pharmaceutical Industry, Oncology, Pediatrics, and Cosmetics. This experience broadened my
-                        understanding of specialized pharmacy sectors and introduced me to diverse career paths in the
-                        pharmaceutical industry.</p>
-                </div>
-
-                <div class="card experience-card">
-                    <div class="med-icon">🗣️</div>
-                    <h3>Communication Course</h3>
-                    <h4>McKinsey &amp; Company</h4>
-                    <p>Completed a communication skills course by McKinsey & Company, which improved my professional
-                        communication, presentation, and interpersonal interaction skills. This course strengthened my
-                        ability to communicate effectively in academic and workplace environments.</p>
-                </div>
-
-                <div class="card experience-card">
-                    <div class="med-icon">📈</div>
-                    <h3>Sales & Marketing Experience</h3>
-                    <h4>Mohab Building Dream (MBD)</h4>
-                    <p>Worked with Mohab Building Dream (MBD) as a marketing team member promoting First Aid courses.
-                        This role developed my sales abilities, persuasion skills, and customer engagement experience.
-                    </p>
-                </div>
+    <!-- ============ 07 LEADERSHIP ============ -->
+    <section class="section section-gray" id="activities">
+      <div class="container">
+        <p class="label reveal"><i class="dot"></i> LEADERSHIP &amp; ACTIVITIES</p>
+        <div class="lead-grid">
+          <div>
+            <h2 class="h2 reveal">BEYOND THE<br>COUNTER.</h2>
+            <p class="lead-org reveal"><strong>Clinical Integrated Team (CIT)</strong> &mdash; Member</p>
+            <div class="committees reveal">
+              <span class="chip">Public Relations (PR) Committee</span>
+              <span class="chip">Human Resources (HR) Committee</span>
             </div>
+          </div>
+          <ul class="lead-skills reveal">
+            <li>Teamwork</li>
+            <li>Communication</li>
+            <li>Coordination</li>
+            <li>Collaboration</li>
+            <li>Organizational Skills</li>
+            <li>Leadership Development</li>
+          </ul>
         </div>
+      </div>
     </section>
 
-    <!-- 5. Student Activities Section -->
-    <section id="activities" class="section">
-        <div class="container reveal">
-            <h2 class="section-title">Student Activities</h2>
-            <h3 class="subsection-title">Clinical Integrated Team (CIT)</h3>
-            <div class="grid-layout">
-                <div class="card activity-card">
-                    <h3>PR Member</h3>
-                    <p>Responsible for representing the team professionally and helping strengthen its public image
-                        through effective communication and coordination with others. This role improved my
-                        interpersonal communication, networking, and teamwork skills.</p>
-                </div>
-                <div class="card activity-card">
-                    <h3>FR Member</h3>
-                    <p>Worked on building positive relationships inside and outside the team and supporting
-                        collaboration between members and external participants. This experience enhanced my
-                        relationship-building, organizational, and event coordination abilities.</p>
-                </div>
+    <!-- ============ 08 SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <p class="label reveal"><i class="dot"></i> SKILLS</p>
+        <h2 class="h2 reveal">SKILLS THAT DRIVE MY<br>PROFESSIONAL GROWTH.</h2>
+        <div class="skills-grid">
+          <div class="skill-col reveal">
+            <h3>Pharmaceutical Skills</h3>
+            <div class="tags">
+              <span>Community Pharmacy Practice</span><span>Medication Dispensing</span><span>Prescription Handling</span><span>Patient Counseling</span><span>OTC Product Knowledge</span><span>Pharmaceutical Product Knowledge</span><span>Infant Nutrition Product Knowledge</span>
             </div>
+          </div>
+          <div class="skill-col reveal">
+            <h3>Professional Skills</h3>
+            <div class="tags">
+              <span>Communication</span><span>Teamwork</span><span>Problem Solving</span><span>Time Management</span><span>Adaptability</span><span>Presentation Skills</span><span>Customer Service</span>
+            </div>
+          </div>
+          <div class="skill-col reveal">
+            <h3>Digital &amp; Research Skills</h3>
+            <div class="tags">
+              <span>Scientific Research Fundamentals</span><span>Microsoft Office</span><span>Digital Communication</span><span>Online Learning &amp; Collaboration</span>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- 6. Skills Section -->
-    <section id="skills" class="section bg-light-blue">
-        <div class="container reveal">
-            <h2 class="section-title">Skills</h2>
-            <div class="grid-layout skills-grid">
-
-                <div class="card skill-card">
-                    <div class="skill-icon">🌐</div>
-                    <h3>Languages</h3>
-                    <ul class="clean-list">
-                        <li>English Level: B2</li>
-                    </ul>
-                </div>
-
-                <div class="card skill-card">
-                    <div class="skill-icon">🤝</div>
-                    <h3>Professional Soft Skills</h3>
-                    <ul class="clean-list">
-                        <li>Strong Communication Skills</li>
-                        <li>Patient Counseling</li>
-                        <li>Sales & Marketing</li>
-                        <li>Teamwork and Collaboration</li>
-                    </ul>
-                </div>
-
-                <div class="card skill-card">
-                    <div class="skill-icon">💻</div>
-                    <h3>Software Proficiency</h3>
-                    <ul class="clean-list">
-                        <li>Microsoft Word</li>
-                        <li>Microsoft Excel</li>
-                        <li>Microsoft PowerPoint</li>
-                    </ul>
-                </div>
-
-            </div>
+    <!-- ============ 09 PROJECTS ============ -->
+    <section class="section section-gray" id="projects">
+      <div class="container">
+        <p class="label reveal"><i class="dot"></i> PROJECTS &amp; ACADEMIC WORK</p>
+        <h2 class="h2 reveal">ACADEMIC<br>WORK.</h2>
+        <div class="proj-grid">
+          <article class="proj reveal">
+            <span class="proj-num">01</span>
+            <h3>Scientific Research &mdash; Basics Level</h3>
+            <p>Research fundamentals through the Egypt Scholars ES Lab Program (12-week online class).</p>
+            <span class="proj-tag">Research</span>
+          </article>
+          <article class="proj reveal">
+            <span class="proj-num">02</span>
+            <h3>Academic Pharmaceutical Projects</h3>
+            <p>Coursework and scientific presentations at the Faculty of Pharmacy, Minia National University.</p>
+            <span class="proj-tag">Academic</span>
+          </article>
+          <article class="proj reveal">
+            <span class="proj-num">03</span>
+            <h3>Product Knowledge &amp; Marketing</h3>
+            <p>Pharmaceutical product knowledge and presentation work from industry training programs.</p>
+            <span class="proj-tag">Industry</span>
+          </article>
+          <article class="proj proj-more reveal" aria-label="More projects coming">
+            <span class="proj-plus" aria-hidden="true">+</span>
+            <p>More academic work added as it grows.</p>
+          </article>
         </div>
+      </div>
     </section>
 
-    <!-- 7. Career Objective Section -->
-    <section id="objective" class="section">
-        <div class="container reveal">
-            <h2 class="section-title">Career Objective</h2>
-            <div class="card objective-card primary-gradient-bg">
-                <p>As a motivated Clinical Pharmacy student, I am seeking opportunities in pharmaceutical manufacturing
-                    companies, hospitals, and medical representative roles, where I can apply my academic knowledge,
-                    gain practical industry experience, and develop my career across different pharmaceutical sectors.
-                </p>
-            </div>
+    <!-- ============ 10 CONTACT ============ -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <p class="label reveal"><i class="dot"></i> CONTACT</p>
+        <h2 class="h2 h2-xl reveal">LET'S <span class="red">CONNECT</span><span class="dot-xl">.</span></h2>
+        <p class="contact-sub reveal">Open to professional connections, learning opportunities, and collaborations.</p>
+        <div class="contact-actions reveal">
+          <a class="btn btn-dark" href="mailto:ahmedabdosaif24@gmail.com">Email Me <span aria-hidden="true">&#8599;</span></a>
+          <a class="btn btn-red" href="https://wa.me/201093630379" target="_blank" rel="noopener">WhatsApp Me <span aria-hidden="true">&#8599;</span></a>
         </div>
+        <div class="contact-grid reveal">
+          <a class="contact-item" href="mailto:ahmedabdosaif24@gmail.com"><span>Email</span><strong>ahmedabdosaif24@gmail.com</strong></a>
+          <a class="contact-item" href="tel:+201093630379"><span>Phone</span><strong>01093630379</strong></a>
+          <a class="contact-item" href="https://www.linkedin.com/in/ahmed-abdulhamed-885a562b2/" target="_blank" rel="noopener"><span>LinkedIn</span><strong>ahmed-abdulhamed <i aria-hidden="true">&#8599;</i></strong></a>
+          <a class="contact-item" href="https://www.facebook.com/share/18ujuHs5Ay/" target="_blank" rel="noopener"><span>Facebook</span><strong>Ahmed Abdulhamed <i aria-hidden="true">&#8599;</i></strong></a>
+        </div>
+      </div>
     </section>
+  </main>
 
-    <!-- 8. Contact Section -->
-    <section id="contact" class="section bg-light-blue">
-        <div class="container reveal">
-            <h2 class="section-title">Contact Information</h2>
-            <div class="contact-layout">
-
-                <div class="contact-details">
-                    <div class="card info-card">
-                        <div class="info-item">
-                            <span class="info-icon">✉️</span>
-                            <div>
-                                <h4>Email</h4>
-                                <a href="mailto:ahmedabdosaif24@gmail.com">ahmedabdosaif24@gmail.com</a>
-                            </div>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-icon">📞</span>
-                            <div>
-                                <h4>Phone</h4>
-                                <a href="tel:01093630379">01093630379</a>
-                            </div>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-icon">🔗</span>
-                            <div>
-                                <h4>LinkedIn</h4>
-                                <a href="https://www.linkedin.com/in/ahmed-a-885a562b2" target="_blank"
-                                    rel="noopener noreferrer">Ahmed A.</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="picture/as-logo.jpg" alt="AS logo" class="footer-logo">
+        <p class="signature footer-sig">Ahmed Abdulhamed</p>
+        <p class="footer-desc">Clinical Pharmacist &amp; Pharmacy Student &mdash; combining pharmaceutical knowledge, practical experience, and continuous professional development.</p>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/ahmed-abdulhamed-885a562b2/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4v15h-4V8zm7.5 0h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-7.9c0-1.88-.03-4.3-2.62-4.3-2.62 0-3.02 2.05-3.02 4.17V23H8V8z"/></svg></a>
+          <a href="https://www.facebook.com/share/18ujuHs5Ay/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.3-.04-1.3-.13-2.45-.13-2.4 0-4.05 1.47-4.05 4.17v2.33H7.5V13h2.7v8h3.3z"/></svg></a>
+          <a href="https://wa.me/201093630379" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a9.9 9.9 0 0 0-8.5 15.1L2 22l5-1.4A10 10 0 1 0 12 2zm5.4 14.1c-.23.65-1.35 1.24-1.87 1.29-.5.05-1.13.24-3.8-.8-3.2-1.26-5.24-4.53-5.4-4.74-.16-.21-1.3-1.73-1.3-3.3 0-1.57.82-2.34 1.11-2.66.29-.32.63-.4.84-.4h.6c.2 0 .46-.07.72.55.26.63.9 2.18.98 2.34.08.16.13.35.02.56-.1.21-.16.34-.32.53-.16.19-.34.42-.48.56-.16.16-.33.34-.14.66.19.32.84 1.39 1.8 2.25 1.24 1.1 2.28 1.45 2.6 1.61.32.16.51.14.7-.08.19-.21.8-.94 1.02-1.26.21-.32.42-.26.7-.16.29.11 1.84.87 2.16 1.03.32.16.53.24.61.37.08.14.08.79-.15 1.44z"/></svg></a>
+          <a href="mailto:ahmedabdosaif24@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm10 8.6L3.6 6.2v12h16.8v-12L12 12.6zM4.5 5.5h15L12 10.9 4.5 5.5z"/></svg></a>
         </div>
-    </section>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <span>Navigation</span>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#training">Training</a>
+        <a href="#education">Education</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#activities">Activities</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-contact">
+        <span>Contact</span>
+        <a href="mailto:ahmedabdosaif24@gmail.com">ahmedabdosaif24@gmail.com</a>
+        <a href="tel:+201093630379">01093630379</a>
+        <p>Minya, Egypt</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Ahmed Abdulhamed. All Rights Reserved.</p>
+    </div>
+  </footer>
 
-    <!-- 9. Footer -->
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Ahmed Abdulhamed Mohamed | Clinical Pharmacy Portfolio</p>
-        </div>
-    </footer>
-
-    <script src="js/script.js"></script>
+  <script src="js/script.js" defer></script>
 </body>
-
 </html>

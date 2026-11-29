@@ -1,103 +1,69 @@
-document.addEventListener('DOMContentLoaded', () => {
+// Ahmed Abdulhamed — Portfolio interactions
 
-    // 1. Theme Toggle Logic
-    const themeToggleBtn = document.getElementById('theme-toggle');
-    const body = document.body;
-
-    // Check localStorage for saved theme
-    const savedTheme = localStorage.getItem('portfolio-theme');
-    if (savedTheme === 'dark') {
-        body.classList.add('dark-mode');
-        themeToggleBtn.textContent = '☀️';
-    } else {
-        themeToggleBtn.textContent = '🌙';
-    }
-
-    themeToggleBtn.addEventListener('click', () => {
-        body.classList.toggle('dark-mode');
-        
-        if (body.classList.contains('dark-mode')) {
-            localStorage.setItem('portfolio-theme', 'dark');
-            themeToggleBtn.textContent = '☀️';
-        } else {
-            localStorage.setItem('portfolio-theme', 'light');
-            themeToggleBtn.textContent = '🌙';
-        }
-    });
-
-    // 2. Scroll Reveal Animations
-    const reveals = document.querySelectorAll('.reveal');
-
-    const revealOnScroll = () => {
-        const windowHeight = window.innerHeight;
-        const revealPoint = 120;
-
-        reveals.forEach(reveal => {
-            const elementTop = reveal.getBoundingClientRect().top;
-            if (elementTop < windowHeight - revealPoint) {
-                reveal.classList.add('active');
-            }
-        });
-    };
-
-    window.addEventListener('scroll', revealOnScroll);
-    revealOnScroll(); // Trigger initially on page load
-
-    // 3. Smooth Scrolling for Navigation
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            e.preventDefault();
-            const targetId = this.getAttribute('href');
-            if(targetId === '#') return;
-
-            const targetElement = document.querySelector(targetId);
-            if(targetElement) {
-                // Account for fixed navbar height if necessary
-                const offsetTop = targetElement.getBoundingClientRect().top + window.scrollY - 70;
-                window.scrollTo({
-                    top: offsetTop,
-                    behavior: 'smooth'
-                });
-
-                // Close mobile menu if open
-                const navLinksMenu = document.querySelector('.nav-links');
-                const mobileMenuBtnTrigger = document.getElementById('mobile-menu-btn');
-                if (navLinksMenu && navLinksMenu.classList.contains('active')) {
-                    navLinksMenu.classList.remove('active');
-                    if (mobileMenuBtnTrigger) {
-                        mobileMenuBtnTrigger.innerHTML = '☰';
-                        mobileMenuBtnTrigger.style.fontSize = '2rem';
-                    }
-                }
-            }
-        });
-    });
-
-    // 4. Mobile Menu Toggle
-    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-    const navLinks = document.querySelector('.nav-links');
-
-    if (mobileMenuBtn && navLinks) {
-        mobileMenuBtn.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            if (navLinks.classList.contains('active')) {
-                mobileMenuBtn.innerHTML = '✕';
-                mobileMenuBtn.style.fontSize = '1.8rem';
-            } else {
-                mobileMenuBtn.innerHTML = '☰';
-                mobileMenuBtn.style.fontSize = '2rem';
-            }
-        });
-    }
-
-    // 5. Navbar styling on scroll
-    const navbar = document.querySelector('.navbar');
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 40) {
-            navbar.style.boxShadow = 'var(--shadow-md)';
-        } else {
-            navbar.style.boxShadow = 'var(--shadow-sm)';
-        }
-    });
-
+// Day / night theme toggle
+const themeToggle = document.getElementById('themeToggle');
+const rootEl = document.documentElement;
+const setThemeLabel = () =>
+  themeToggle.setAttribute('aria-label',
+    rootEl.getAttribute('data-theme') === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+setThemeLabel();
+themeToggle.addEventListener('click', () => {
+  const next = rootEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  rootEl.setAttribute('data-theme', next);
+  localStorage.setItem('theme', next);
+  setThemeLabel();
 });
+
+// Sticky nav border on scroll
+const nav = document.getElementById('nav');
+const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 10);
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+// Mobile menu
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+menuBtn.addEventListener('click', () => {
+  const open = navLinks.classList.toggle('open');
+  menuBtn.classList.toggle('open', open);
+  menuBtn.setAttribute('aria-expanded', String(open));
+});
+navLinks.querySelectorAll('a').forEach((a) =>
+  a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuBtn.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  })
+);
+
+// Scroll-triggered reveal animations
+const revealObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+);
+document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+// Active section indicator in nav
+const sections = [...document.querySelectorAll('main section[id]')];
+const linkFor = (id) => document.querySelector(`.nav-link[href="#${id}"]`);
+const sectionObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      const link = linkFor(entry.target.id);
+      if (!link) return;
+      if (entry.isIntersecting) {
+        document.querySelectorAll('.nav-link.active').forEach((l) => l.classList.remove('active'));
+        link.classList.add('active');
+      }
+    });
+  },
+  { rootMargin: '-45% 0px -50% 0px' }
+);
+sections.forEach((s) => sectionObserver.observe(s));
